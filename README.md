@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <img src="public/logo.png" width="180" alt="Logo Acessa Recife & Olinda">
+  <img src="img/logo.png" width="350" alt="Logo Acessa Recife & Olinda">
 
   # Acessa Recife & Olinda
 
