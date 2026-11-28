@@ -95,19 +95,17 @@ Espaço destinado ao vídeo de apresentação e demonstração do Acessa Recife 
 
 </div>
 
-## 👨‍💻 Equipe de desenvolvimento
+## 💻 Equipe de desenvolvimento
 
 Projeto desenvolvido em equipe como parte do Projeto Integrador (PI) da Faculdade SENAC.
 
-| Integrante | Responsabilidades | GitHub |
-|---|---|---|
-| Nome do integrante 1 | Responsabilidades no projeto | [@usuario](https://github.com/usuario) |
-| Nome do integrante 2 | Responsabilidades no projeto | [@usuario](https://github.com/usuario) |
-| Nome do integrante 3 | Responsabilidades no projeto | [@usuario](https://github.com/usuario) |
-| Nome do integrante 4 | Responsabilidades no projeto | [@usuario](https://github.com/usuario) |
-| Nome do integrante 5 | Responsabilidades no projeto | [@usuario](https://github.com/usuario) |
-
----
+| Integrante | Responsabilidades | GitHub | LinkedIn |
+|---|---|---|---|
+| João Álvaro | ---------- | <a href="https://github.com/USUARIO"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a> | <a href="https://www.linkedin.com/in/USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a> |
+| Keven Whaine | ---------- | <a href="https://github.com/USUARIO"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a> | <a href="https://www.linkedin.com/in/USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a> |
+| Douglas da silva | ---------- | <a href="https://github.com/USUARIO"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a> | <a href="https://www.linkedin.com/in/USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a> |
+| Rafael cabral | ---------- | <a href="https://github.com/USUARIO"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a> | <a href="https://www.linkedin.com/in/USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a> |
+| Vinicius Borges | ---------- | <a href="https://github.com/USUARIO"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a> | <a href="https://www.linkedin.com/in/USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a> |
 
 <div align="center">
 
