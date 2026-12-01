@@ -71,7 +71,7 @@ Inicialmente, o projeto contempla três destinos:
 
 ## 🏢 Modelo de negócio
 
-**B2G — Business to Business**
+**B2G — Business-to-Government**
 
 O Acessa Recife & Olinda foi concebido como uma proposta direcionada principalmente à Prefeitura do Recife.
 
