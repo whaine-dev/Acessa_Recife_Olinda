@@ -71,7 +71,7 @@ Inicialmente, o projeto contempla três destinos:
 
 ## 🏢 Modelo de negócio
 
-**B2B — Business to Business**
+**B2G — Business to Business**
 
 O Acessa Recife & Olinda foi concebido como uma proposta direcionada principalmente à Prefeitura do Recife.
 
@@ -81,19 +81,31 @@ A iniciativa apresenta uma solução de turismo acessível que poderá ser imple
 - **Usuários finais:** pessoas que necessitam de recursos e serviços de acessibilidade.
 - **Proposta:** transporte turístico adaptado integrado a uma plataforma digital.
 
-## 🎬 Apresentação do projeto
+## 🎨 Protótipo do projeto
 
-Espaço destinado ao vídeo de apresentação e demonstração do Acessa Recife & Olinda.
+O protótipo do Acessa Recife & Olinda foi desenvolvido no Figma para apresentar visualmente a proposta da plataforma e suas principais funcionalidades.
 
-<!-- Substitua pelo link do vídeo quando estiver disponível. -->
+<p align="center">
+  <img src="CAMINHO_DA_IMAGEM_1" width="30%" alt="Tela inicial">
+  <img src="CAMINHO_DA_IMAGEM_2" width="30%" alt="Destinos turísticos">
+  <img src="CAMINHO_DA_IMAGEM_3" width="30%" alt="Recursos de acessibilidade">
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="LINK_DO_FIGMA">
+    <img src="https://img.shields.io/badge/Acessar_protótipo-Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Acessar protótipo no Figma">
+  </a>
+</p>
 
-  **Vídeo de apresentação**
+## 📊 Apresentação em slides
 
-  [▶ Assistir à apresentação do projeto](LINK_DO_VIDEO)
+Confira nossa apresentação com os principais pontos do projeto: problema identificado, solução proposta, público-alvo, processo de desenvolvimento e protótipo.
 
-</div>
+<p align="center">
+  <a href="LINK_DA_APRESENTACAO">
+    <img src="https://img.shields.io/badge/Ver_apresentação-Google_Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Ver apresentação em slides">
+  </a>
+</p>
 
 ## 💻 Equipe de desenvolvimento
 
@@ -101,11 +113,11 @@ Projeto desenvolvido em equipe como parte do Projeto Integrador (PI) da Faculdad
 
 | Integrante | Responsabilidades | GitHub | LinkedIn |
 |---|---|---|---|
-| João Álvaro | ---------- | <a href="https://github.com/IntAlvaro"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a> | <a href="https://www.linkedin.com/in/jo%C3%A3o-%C3%A1lvaro-santos-batista-051874399/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a> |
-| Keven Whaine | ---------- | <a href="https://github.com/whaine-dev"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a> | <a href="https://www.linkedin.com/in/keven-whaine-1a5326408/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a> |
-| Douglas da silva | ---------- | <a href="https://github.com/USUARIO"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a> | <a href="https://www.linkedin.com/in/USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a> |
-| Rafael cabral | ---------- | <a href="https://github.com/cabralsilva2"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a> | <a href="https://www.linkedin.com/in/cabralsilva1/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a> |
-| Vinicius Borges | ---------- | <a href="https://github.com/USUARIO"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a> | <a href="https://www.linkedin.com/in/USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a> |
+| Keven Whaine | Bando de Dados MySQL(Modelagem Conceitual e Script), Apresentador, Disign no figma, UX/UI, Apoio a Geral| <a href="https://github.com/whaine-dev"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a> | <a href="https://www.linkedin.com/in/keven-whaine-1a5326408/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a> |
+| João Álvaro | UX/UI, Protótipo e Disigin no Figma, Organizador do Slide, Apresentador, Gestão de Projetos e Apoio Geral| <a href="https://github.com/IntAlvaro"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a> | <a href="https://www.linkedin.com/in/jo%C3%A3o-%C3%A1lvaro-santos-batista-051874399/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a> |
+| Douglas da silva | Product Owner, Banco de dados(Modelagem Lógica) | <a href="https://github.com/USUARIO"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a> | <a href="https://www.linkedin.com/in/USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a> |
+| Rafael cabral | Ideia do projeto, Pesquisador, Apoio a Gestão do Trello e Documentação Figjam | <a href="https://github.com/cabralsilva2"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a> | <a href="https://www.linkedin.com/in/cabralsilva1/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a> |
+| Vinicius Borges | Pesquisa Exploratória | <a href="https://github.com/USUARIO"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a> | <a href="https://www.linkedin.com/in/USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a> |
 
 <div align="center">
 
