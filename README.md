@@ -27,7 +27,7 @@ A iniciativa combina um serviço de transporte turístico realizado por meio de 
 
 O projeto busca reduzir barreiras que dificultam o acesso ao turismo, promovendo inclusão social, autonomia e igualdade de oportunidades. Sua proposta é oferecer uma experiência turística que considere diferentes necessidades de acessibilidade, proporcionando mais conforto, segurança e participação.
 
-Além da solução tecnológica, o Acessa Recife & Olinda apresenta uma proposta de negócio no modelo **B2B (Business to Business)**, direcionada principalmente à Prefeitura do Recife, como uma alternativa de serviço público voltado ao turismo inclusivo.
+Além da solução tecnológica, o Acessa Recife & Olinda apresenta uma proposta de negócio no modelo **B2G — Business-to-Government**, direcionada principalmente à Prefeitura do Recife, como uma alternativa de serviço público voltado ao turismo inclusivo.
 
 ## 🎯 Objetivo
 
