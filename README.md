@@ -92,7 +92,7 @@ O protótipo do Acessa Recife & Olinda foi desenvolvido no Figma para apresentar
 </p>
 
 <p align="center">
-  <a href="LINK_DO_FIGMA">
+  <a href="https://www.figma.com/make/KjYdIMUOKKGnTk37CSzMgr/Acessa-Recife---Olinda?t=sxeNMAtzjoUin8Qv-20&fullscreen=1&code-node-id=0-6">
     <img src="https://img.shields.io/badge/Acessar_protótipo-Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Acessar protótipo no Figma">
   </a>
 </p>
@@ -102,7 +102,7 @@ O protótipo do Acessa Recife & Olinda foi desenvolvido no Figma para apresentar
 Confira nossa apresentação com os principais pontos do projeto: problema identificado, solução proposta, público-alvo, processo de desenvolvimento e protótipo.
 
 <p align="center">
-  <a href="LINK_DA_APRESENTACAO">
+  <a href="https://drive.google.com/drive/folders/16OlA_rZMcc8m8MmoeL0eqVjXs_BzJjK7">
     <img src="https://img.shields.io/badge/Ver_apresentação-Google_Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Ver apresentação em slides">
   </a>
 </p>
