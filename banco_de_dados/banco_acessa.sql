@@ -270,25 +270,3 @@ INSERT INTO reserva (assento, data_hora, pagamento, id_cliente, id_viagem) VALUE
 (1,  '2026-11-10 15:00:00', 'confirmado', 6, 5),
 (20, '2026-11-12 08:00:00', 'confirmado', 7, 6),
 (15, '2026-11-15 09:30:00', 'confirmado', 8, 7);
- 
---colocando em prática antes que o sr veja, mas pode olhar os commits kkk
-
-SELECT c.nome, r.pagamento 
-FROM cliente c
-INNER JOIN reserva r
-  ON c.id_cliente = r.id_cliente;
-
-  SELECT * FROM cliente c  
-
-  INNER JOIN avaliacao a
-    ON c.id_cliente = a.id_cliente
-
-  INNER JOIN midia m 
-    ON a.id_avaliacao = m.id_avaliacao;
-    
- SELECT * FROM local l
-    INNER JOIN endereco e 
-      ON l.id_local = e.id_localm,
-
-    INNER JOIN informacao i 
-      ON i.id_informacao = l.id_informacao;
