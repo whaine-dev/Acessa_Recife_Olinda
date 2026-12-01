@@ -86,9 +86,9 @@ A iniciativa apresenta uma solução de turismo acessível que poderá ser imple
 O protótipo do Acessa Recife & Olinda foi desenvolvido no Figma para apresentar visualmente a proposta da plataforma e suas principais funcionalidades.
 
 <p align="center">
-  <img src="CAMINHO_DA_IMAGEM_1" width="30%" alt="Tela inicial">
-  <img src="CAMINHO_DA_IMAGEM_2" width="30%" alt="Destinos turísticos">
-  <img src="CAMINHO_DA_IMAGEM_3" width="30%" alt="Recursos de acessibilidade">
+  <img src="img/telainicio.jpeg" width="30%" alt="Tela inicial">
+  <img src="img/telamapa.jpeg" width="30%" alt="Destinos turísticos">
+  <img src="img/telapontos.jpeg" width="30%" alt="Recursos de acessibilidade">
 </p>
 
 <p align="center">
